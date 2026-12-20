@@ -1,1 +1,0 @@
-# university-minecraft-community
